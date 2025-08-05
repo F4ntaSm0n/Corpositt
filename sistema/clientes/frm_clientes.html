@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Clientes</title>
+    <link href="../css/bootstrap.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    
+<section id="formulario" class="mt-5 mb-5">
+  <div class="container">
+    <form id="form_clientes" name="form_custodio" enctype='multipart/form-data' method="POST" class="mt-4 mb-4">
+
+      <div class="row">
+        <h3 class="mb-4">Registrar Clientes</h3>
+        
+
+        <div class="col-6">
+          <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre del cliente</label>
+            <input type="text" class="form-control" id="Nombre" name="nombre" required>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="mb-3">
+            <label for="empresa" class="form-label">Nombre empresa</label>
+            <input type="text" class="form-control" id="empresa" name="empresa" required>
+          </div>
+        </div>
+
+         <div class="col-6">
+          <div class="mb-3">
+            <label for="telefono" class="form-label">Teléfono</label>
+            <input type="tel" class="form-control" id="telefono" name="telefono" required>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="mb-3">
+            <label for="correo" class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" id="correo" name="correo" required>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="mb-3">
+             <label for="comentarios" class="form-label">Comentarios</label>
+             <textarea class="form-control" id="comentarios" name="comentarios" rows="3" > </textarea>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="mb-3">           
+              <button type="button" class="btn btn-primary" id="btn-agregar-custodio"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
+              <input type="hidden" name="dml" value="insert"/>
+          </div>
+        </div>
+
+      </div>
+    </form>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Automoviles</title>
+    <link href="../css/bootstrap.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    
+<section id="formulario" class="mt-5 mb-5">
+  <div class="container">
+    <form id="form_automovil" name="form_automovil" enctype='multipart/form-data' method="POST" class="mt-4 mb-4">
+
+      <div class="row">
+        <h3 class="mb-4">Registrar Automoviles</h3>
+        
+        <div class="col-6">
+          <div class="mb-3">
+            <label for="marca" class="form-label">Marca del automovil</label>
+            <input type="text" class="form-control" id="marca" name="marca" required>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="mb-3">
+            <label for="tipoAuto" class="form-label">Tipo de automovil</label>
+            <input type="text" class="form-control" id="tipoAuto" name="tipoAuto" required>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="mb-3">
+            <label for="color" class="form-label">Color del automovil</label>
+            <input type="text" class="form-control" id="color" name="color" required>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="mb-3">
+            <label for="anio" class="form-label">Año</label>
+            <input type="text" class="form-control" id="anio" name="anio" maxlength="4" pattern="\d{4}" require>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="mb-3">
+            <label for="anio" class="form-label">Placas</label>
+            <input type="text" class="form-control" id="placas" name="placas" maxlength="8" required>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="mb-3">
+             <label for="descripcion" class="form-label">Descripción de percances</label>
+             <textarea class="form-control" id="descripcion" name="descripcion" rows="3" > </textarea>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <p>Disponibilidad: </p>
+            <div class="mb-3">
+               <div class="form-check">
+                <input class="form-check-input" type="radio" name="disponibilidadAuto" id="disponibilidadAuto" value="Sí">
+                <label class="form-check-label" for="disponibilidadAuto">
+                  Sí
+                </label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="disponibilidadAuto" id="noDisponibilidadAuto" value="No">
+                <label class="form-check-label" for="disponibilidadAuto">
+                  No
+                </label>
+              </div>
+            </div>
+        </div>
+
+
+
+
+        <div class="col-12">
+          <div class="mb-3">           
+              <button type="button" class="btn btn-primary" id="btn-agregar-automovil"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
+              <input type="hidden" name="dml" value="insert"/>
+          </div>
+        </div>
+
+      </div>
+    </form>
+  </div>
+</section>
+<script src="../sistema/automoviles/automoviles.js"></script>
+
+</body>
+</html>
